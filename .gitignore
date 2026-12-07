@@ -1,2 +1,5 @@
 /target
 .env
+
+# Personal Claude settings; .claude/settings.json is shared
+.claude/settings.local.json
